@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { Sparkles } from "lucide-react";
 import { FaGitAlt, FaReact } from "react-icons/fa";
 import { RiNextjsFill, RiVercelLine } from "react-icons/ri";
 import {
@@ -50,9 +51,19 @@ function Tech() {
     <section>
       <div className="h-[150vh] bg-white py-10 px-8">
         <div className="sticky top-20 flex flex-col">
-          <div className="text-zprimary text-justify flex flex-col gap-2 md:max-w-1/2 md:mx-auto w-full">
-            <p className="text-4xl font-chonburi">Tech Stack</p>
-            <p className="mt-6 md:text-lg">
+          <div className="mx-auto flex w-full max-w-5xl flex-col gap-2 text-left text-zprimary">
+            <div className="mb-2 inline-flex w-fit items-center gap-2 rounded-full border border-zprimary/15 bg-[#f4f6ff] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.18em] text-zprimary">
+              <Sparkles
+                size={13}
+                className="text-zsecondary"
+                aria-hidden="true"
+              />
+              My toolkit
+            </div>
+            <h2 className="font-chonburi text-4xl sm:text-5xl">
+              Tech stack<span className="text-zsecondary">.</span>
+            </h2>
+            <p className="mt-1 max-w-xl text-sm leading-6 text-zprimary/70 md:text-base">
               Here&apos;s my stack—built for crafting sleek, fast, and dynamic
               web experiences.
             </p>
@@ -62,7 +73,7 @@ function Tech() {
               whileInView="show"
               exit="exit"
               viewport={{ amount: 0.2 }}
-              className="grid grid-cols-3 md:grid-cols-3 text-center gap-6 place-items-center mt-2 md:mt-4"
+              className="mt-6 grid grid-cols-3 place-items-center gap-6 text-center md:mt-8"
             >
               {items.map(({ Icon, label }, index) => (
                 <motion.div

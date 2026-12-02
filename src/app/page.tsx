@@ -5,6 +5,7 @@ import Hero from "@/components/motion/hero";
 import Project from "@/components/motion/project";
 import Tech from "@/components/motion/tech";
 import ZNavbar from "@/components/navbar/znavbar";
+import ChatWidget from "@/components/chat/ChatWidget";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <Tech />
         <Project />
         <ZFooter />
+        <ChatWidget />
       </PageWrapper>
     </main>
   );

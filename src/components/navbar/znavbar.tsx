@@ -29,11 +29,8 @@ function ZNavbar() {
       <Link href="/" className="py-4 font-chonburi">
         VLXM.DEV
       </Link>
-      {/* <a href={"/api/download"} className="zbutton">
-        Download My CV
-      </a> */}
-      <a href="/file/cv.pdf" download className="zbutton">
-        Download My CV
+      <a href="/file/CV-Mochammad-Fernanda.pdf" download className="zbutton">
+        Download CV
       </a>
     </motion.nav>
   );
