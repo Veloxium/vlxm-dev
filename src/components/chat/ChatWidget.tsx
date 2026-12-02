@@ -21,7 +21,7 @@ export default function ChatWidget() {
     {
       role: "assistant",
       content:
-        "Halo! Saya asisten virtual Veloxium. Mau tahu lebih banyak tentang skill, pengalaman, atau proyek saya?",
+        "Halo! Saya asisten virtual Mochammad Fernanda. Mau tahu lebih banyak tentang skill, pengalaman, atau proyek saya?",
     },
   ]);
   const bottomRef = useRef<HTMLDivElement>(null);
@@ -102,7 +102,7 @@ export default function ChatWidget() {
                       Tanya tentang saya
                     </h2>
                     <p className="mt-1 text-[11px] text-white/70">
-                      Asisten virtual Veloxium
+                      Asisten virtual Mochammad Fernanda. 
                     </p>
                   </div>
                 </div>
