@@ -47,7 +47,7 @@ function ZFooter() {
           </div>
 
           <a
-            href="mailto:veloxium.dev@gmail.com"
+            href="mailto:mochammadfernanda.09@gmail.com"
             className="inline-flex w-fit items-center gap-2 rounded-md border-2 border-b-4 border-r-4 border-white/80 bg-zsecondary px-5 py-3 text-sm font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-white hover:text-zprimary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
             Let&apos;s connect
